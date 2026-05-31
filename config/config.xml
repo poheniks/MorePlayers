@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<MapSizes>
+		<!-- Standard MapSize Domain - For ages where civs on both landmasses can win victories. -->
+		<Row Domain="StandardMapSizes" MapSizeType="MAPSIZE_EXTRA" Name="LOC_MAPSIZE_EXTRA_NAME" Description="LOC_MAPSIZE_EXTRA_DESCRIPTION" MinPlayers="2" MaxPlayers="24" MaxHumans="24" DefaultPlayers="12" SortIndex="100"/>
+		<!-- Distant Lands MapSize Domain - For ages where only civs on landmass1 can win victories. -->
+		<Row Domain="DistantLandsMapSizes" MapSizeType="MAPSIZE_EXTRA" Name="LOC_MAPSIZE_EXTRA_NAME" Description="LOC_MAPSIZE_EXTRA_DESCRIPTION" MinPlayers="2" MaxPlayers="24" MaxHumans="24" DefaultPlayers="12" SortIndex="100"/>
+	</MapSizes>
+</Database>

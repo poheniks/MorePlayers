@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Maps>
+		<Row MapSizeType="MAPSIZE_EXTRA" Name="LOC_MAPSIZE_EXTRA_NAME" Description="LOC_MAPSIZE_EXTRA_DESCRIPTION" DefaultPlayers="16" PlayersLandmass1="5" PlayersLandmass2="3" GridWidth="128" GridHeight="80" NumNaturalWonders="10" OceanWidth="8" LakeSizeCutoff="10" LakeGenerationFrequency="25" Continents="6" StartSectorRows="4" StartSectorCols="3"/>
+	</Maps>
+	<MapResourceMinimumAmountModifier>
+		<!--====Default is used if this data isn't filled out for a map type. Tt ensures the resource gen stays consistent per map size================-->
+		<Row MapType="DEFAULT" MapSizeType="MAPSIZE_EXTRA" Amount="4"/>
+	</MapResourceMinimumAmountModifier>
+
+</Database>

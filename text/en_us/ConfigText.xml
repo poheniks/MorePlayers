@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+	<!-- Map Sizes-->
+		<Row Tag="LOC_MAPSIZE_EXTRA_NAME">
+			<Text>Extra</Text>
+		</Row>
+		<Row Tag="LOC_MAPSIZE_EXTRA_DESCRIPTION">
+			<Text>More Players!</Text>
+		</Row>
+	</EnglishText>
+</Database>

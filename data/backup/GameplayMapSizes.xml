@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Maps>
+		<Row MapSizeType="MAPSIZE_TINY" Name="LOC_MAPSIZE_TINY_NAME" Description="LOC_MAPSIZE_TINY_DESCRIPTION" DefaultPlayers="4" PlayersLandmass1="6" PlayersLandmass2="6" GridWidth="60" GridHeight="38" NumNaturalWonders="3" OceanWidth="4" LakeSizeCutoff="6" LakeGenerationFrequency="25" Continents="2" StartSectorRows="3" StartSectorCols="2"/>
+		<Row MapSizeType="MAPSIZE_SMALL" Name="LOC_MAPSIZE_SMALL_NAME" Description="LOC_MAPSIZE_SMALL_DESCRIPTION" DefaultPlayers="6" PlayersLandmass1="6" PlayersLandmass2="6" GridWidth="74" GridHeight="46" NumNaturalWonders="4" OceanWidth="4" LakeSizeCutoff="8" LakeGenerationFrequency="25" Continents="4" StartSectorRows="3" StartSectorCols="3"/>
+		<Row MapSizeType="MAPSIZE_STANDARD" Name="LOC_MAPSIZE_STANDARD_NAME" Description="LOC_MAPSIZE_STANDARD_DESCRIPTION" DefaultPlayers="8" PlayersLandmass1="6" PlayersLandmass2="6" GridWidth="84" GridHeight="54" NumNaturalWonders="5" OceanWidth="4" LakeSizeCutoff="8" LakeGenerationFrequency="25" Continents="4" StartSectorRows="4" StartSectorCols="3"/>
+		<Row MapSizeType="MAPSIZE_LARGE" Name="LOC_MAPSIZE_LARGE_NAME" Description="LOC_MAPSIZE_LARGE_DESCRIPTION" DefaultPlayers="10" PlayersLandmass1="6" PlayersLandmass2="6" GridWidth="96" GridHeight="60" NumNaturalWonders="6" OceanWidth="8" LakeSizeCutoff="10" LakeGenerationFrequency="25" Continents="6" StartSectorRows="4" StartSectorCols="3"/>
+		<Row MapSizeType="MAPSIZE_HUGE" Name="LOC_MAPSIZE_HUGE_NAME" Description="LOC_MAPSIZE_HUGE_DESCRIPTION" DefaultPlayers="10" PlayersLandmass1="6" PlayersLandmass2="6" GridWidth="106" GridHeight="66" NumNaturalWonders="7" OceanWidth="8" LakeSizeCutoff="10" LakeGenerationFrequency="25" Continents="6" StartSectorRows="4" StartSectorCols="3"/>
+	</Maps>
+</Database>

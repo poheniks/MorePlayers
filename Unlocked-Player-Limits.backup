@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="Scapehs-player-limits" version="2"
+	xmlns="ModInfo">
+	<Properties>
+		<Name>Scapeh's Unlocked Player Limits</Name>
+		<Description>Unlocks player limits on all map sizes (2-26 players) and adds a new Giant map size.
+
+Map Sizes:
+- Tiny: 60x38 (2,280 tiles) - Default: 4 players
+- Small: 74x46 (3,404 tiles) - Default: 6 players
+- Standard: 84x54 (4,536 tiles) - Default: 8 players
+- Large: 96x60 (5,760 tiles) - Default: 10 players
+- Huge: 106x66 (6,996 tiles) - Default: 12 players
+- Giant: 114x74 (8,436 tiles) - Default: 14 players
+
+All map sizes support 2-26 players
+
+Also includes:
+- 26 religions (2 additional custom slots)
+- 30 pantheons (12 duplicates)
+- 400+ relics (doubled)
+- 300+ codices (doubled)
+- 380+ artifacts (doubled)</Description>
+		<Authors>Scapeh</Authors>
+		<Package>Mod</Package>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+	</Dependencies>
+	<References>
+		<Mod id="core" title="LOC_MODULE_CORE_NAME"/>
+	</References>
+	<ActionCriteria>
+		<Criteria id="always">
+			<AlwaysMet></AlwaysMet>
+		</Criteria>
+		<Criteria id="antiquity-age-current">
+			<AgeInUse>AGE_ANTIQUITY</AgeInUse>
+		</Criteria>
+		<Criteria id="exploration-age-current">
+			<AgeInUse>AGE_EXPLORATION</AgeInUse>
+		</Criteria>
+		<Criteria id="modern-age-current">
+			<AgeInUse>AGE_MODERN</AgeInUse>
+		</Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="shell-map-sizes" scope="shell" criteria="always">
+			<Properties>
+				<LoadOrder>20</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/RemoveOriginalMapSizes.sql</Item>
+					<Item>data/MapSizes.sql</Item>
+					<Item>data/ReplaceMaps.sql</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/en_US/MapSizesText.sql</Item>
+				</UpdateText>
+				<UIScripts>
+					<Item>ui/mp-add-ai-button.js</Item>
+				</UIScripts>
+			</Actions>
+		</ActionGroup>
+		<ActionGroup id="game-map-params" scope="game" criteria="always">
+			<Properties>
+				<LoadOrder>20</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/GameplayMaps.sql</Item>
+					<Item>data/DuplicateReligions.sql</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/en_US/MapSizesText.sql</Item>
+					<Item>text/en_US/DuplicatesText.sql</Item>
+				</UpdateText>
+				<ImportFiles>
+					<!-- Scripts -->
+					<Item>scripts/kd-tree.js</Item>
+					<Item>scripts/heap.js</Item>
+					<Item>scripts/quadtree.js</Item>
+					<Item>scripts/random-pcg-32.js</Item>
+					<Item>scripts/voronoi-builder.js</Item>
+					<Item>scripts/voronoi-hex.js</Item>
+					<Item>scripts/voronoi-plate.js</Item>
+					<Item>scripts/voronoi-region.js</Item>
+					<Item>scripts/index.d.js</Item>
+					<Item>scripts/age-transition-post-load.js</Item>
+					<!-- Voronoi Generators -->
+					<Item>scripts/voronoi_generators/continent-generator.js</Item>
+					<Item>scripts/voronoi_generators/map-generator.js</Item>
+					<!-- Voronoi Maps -->
+					<Item>scripts/voronoi_maps/continents.js</Item>
+					<Item>scripts/voronoi_maps/map-common.js</Item>
+					<Item>scripts/voronoi_maps/pangaea.js</Item>
+					<Item>scripts/voronoi_maps/shattered-seas.js</Item>
+					<Item>scripts/voronoi_maps/unified-continents-base.js</Item>
+					<!-- Voronoi Rules -->
+					<Item>scripts/voronoi_rules/avoid-edge.js</Item>
+					<Item>scripts/voronoi_rules/avoid-other-regions.js</Item>
+					<Item>scripts/voronoi_rules/cell-area.js</Item>
+					<Item>scripts/voronoi_rules/near-map-center.js</Item>
+					<Item>scripts/voronoi_rules/near-neighbor.js</Item>
+					<Item>scripts/voronoi_rules/near-other-region.js</Item>
+					<Item>scripts/voronoi_rules/near-plate-boundary.js</Item>
+					<Item>scripts/voronoi_rules/near-region-seed.js</Item>
+					<Item>scripts/voronoi_rules/neighbors-in-region.js</Item>
+					<Item>scripts/voronoi_rules/prefer-latitude.js</Item>
+					<Item>scripts/voronoi_rules/rules-base.js</Item>
+					<!-- Maps -->
+					<Item>maps/archipelago.js</Item>
+					<Item>maps/assign-advanced-start-region.js</Item>
+					<Item>maps/assign-starting-plots.js</Item>
+					<Item>maps/continents-plus.js</Item>
+					<Item>maps/continents-voronoi.js</Item>
+					<Item>maps/continents.js</Item>
+					<Item>maps/discovery-generator.js</Item>
+					<Item>maps/elevation-terrain-generator.js</Item>
+					<Item>maps/feature-biome-generator.js</Item>
+					<Item>maps/fractal.js</Item>
+					<Item>maps/index.d.js</Item>
+					<Item>maps/map-debug-helpers.js</Item>
+					<Item>maps/map-globals.js</Item>
+					<Item>maps/map-utilities.js</Item>
+					<Item>maps/natural-wonder-generator.js</Item>
+					<Item>maps/pangaea-plus.js</Item>
+					<Item>maps/pangaea-voronoi.js</Item>
+					<Item>maps/resource-generator.js</Item>
+					<Item>maps/shattered-seas-voronoi.js</Item>
+					<Item>maps/shuffle.js</Item>
+					<Item>maps/snow-generator.js</Item>
+					<Item>maps/terra-incognita.js</Item>
+					<Item>maps/volcano-generator.js</Item>
+				</ImportFiles>
+			</Actions>
+		</ActionGroup>
+		<!-- Duplicate pantheons and codices - loads when antiquity age is active -->
+		<ActionGroup id="game-duplicate-antiquity" scope="game" criteria="antiquity-age-current">
+			<Properties>
+				<LoadOrder>20</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/DuplicatePantheons.sql</Item>
+					<Item>data/DuplicateCodices.sql</Item>
+				</UpdateDatabase>
+			</Actions>
+		</ActionGroup>
+		<!-- Duplicate relics - loads when exploration age is active -->
+		<ActionGroup id="game-duplicate-relics" scope="game" criteria="exploration-age-current">
+			<Properties>
+				<LoadOrder>20</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/DuplicateRelics.sql</Item>
+				</UpdateDatabase>
+			</Actions>
+		</ActionGroup>
+		<!-- Duplicate artifacts - loads when modern age is active -->
+		<ActionGroup id="game-duplicate-artifacts" scope="game" criteria="modern-age-current">
+			<Properties>
+				<LoadOrder>20</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/DuplicateArtifacts.sql</Item>
+				</UpdateDatabase>
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+</Mod>

@@ -1,0 +1,24 @@
+<Database>
+	<MapSizes>
+		<Update>
+			<Where MapSizeType="MAPSIZE_TINY"/>
+			<Set MaxPlayers="24" MaxHumans="24" DefaultPlayers="12"/>
+		</Update>
+		<Update>
+			<Where MapSizeType="MAPSIZE_SMALL"/>
+			<Set MaxPlayers="24" MaxHumans="24" DefaultPlayers="12"/>
+		</Update>
+		<Update>
+			<Where MapSizeType="MAPSIZE_STANDARD"/>
+			<Set MaxPlayers="24" MaxHumans="24" DefaultPlayers="12"/>
+		</Update>
+		<Update>
+			<Where MapSizeType="MAPSIZE_LARGE"/>
+			<Set MaxPlayers="24" MaxHumans="24" DefaultPlayers="12"/>
+		</Update>
+		<Update>
+			<Where MapSizeType="MAPSIZE_HUGE"/>
+			<Set MaxPlayers="24" MaxHumans="24" DefaultPlayers="12"/>
+		</Update>
+	</MapSizes>
+</Database>

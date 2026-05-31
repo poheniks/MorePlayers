@@ -1,0 +1,24 @@
+<Database>
+	<Maps>
+		<Update>
+			<Where MapSizeType="MAPSIZE_TINY"/>
+			<Set PlayersLandmass1="6" PlayersLandmass2="6" DefaultPlayers="12"/>
+		</Update>
+		<Update>
+			<Where MapSizeType="MAPSIZE_SMALL"/>
+			<Set PlayersLandmass1="6" PlayersLandmass2="6" DefaultPlayers="12"/>
+		</Update>
+		<Update>
+			<Where MapSizeType="MAPSIZE_STANDARD"/>
+			<Set PlayersLandmass1="6" PlayersLandmass2="6" DefaultPlayers="12"/>
+		</Update>
+		<Update>
+			<Where MapSizeType="MAPSIZE_LARGE"/>
+			<Set PlayersLandmass1="6" PlayersLandmass2="6" DefaultPlayers="12"/>
+		</Update>
+		<Update>
+			<Where MapSizeType="MAPSIZE_HUGE"/>
+			<Set PlayersLandmass1="6" PlayersLandmass2="6" DefaultPlayers="12"/>
+		</Update>
+	</Maps>
+</Database>
